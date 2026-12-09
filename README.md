@@ -41,8 +41,8 @@
 
 ### 🔨 Recent pull requests
 
-- [technicks89/Lyona#561](https://github.com/technicks89/Lyona/pull/561) - Laptop lid: built-in display off when docked, back on when undocked (#549)
-- [technicks89/Lyona#560](https://github.com/technicks89/Lyona/pull/560) - Settings > System: install updates from the CachyOS v3/v4 repositories through PackageKit (#541)
+- [technicks89/Lyona#572](https://github.com/technicks89/Lyona/pull/572) - lyona-upgrade-all: editors and IDEs (phase 3b, #565)
+- [technicks89/Lyona#571](https://github.com/technicks89/Lyona/pull/571) - lyona-upgrade-all: language toolchain steps (phase 3a, #564)
 - [ChrisTitusTech/dwm-titus#133](https://github.com/ChrisTitusTech/dwm-titus/pull/133) - Debian - LightDM config fix
 - [ChrisTitusTech/dwm-titus#127](https://github.com/ChrisTitusTech/dwm-titus/pull/127) - Fixed debian dconf-cli install
 - [ChrisTitusTech/linutil#1344](https://github.com/ChrisTitusTech/linutil/pull/1344) - 943 Local Setup - Kept Old US Local Setup In place
