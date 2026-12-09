@@ -41,8 +41,8 @@
 
 ### 🔨 Recent pull requests
 
-- [technicks89/Lyona#572](https://github.com/technicks89/Lyona/pull/572) - lyona-upgrade-all: editors and IDEs (phase 3b, #565)
-- [technicks89/Lyona#571](https://github.com/technicks89/Lyona/pull/571) - lyona-upgrade-all: language toolchain steps (phase 3a, #564)
+- [technicks89/Lyona#576](https://github.com/technicks89/Lyona/pull/576) - lyona-upgrade-all: remote hosts, services, firmware, AI tools and the rest (#568)
+- [technicks89/Lyona#575](https://github.com/technicks89/Lyona/pull/575) - lyona-upgrade-all: shells, plugins, dotfiles and CLI extensions (#567)
 - [ChrisTitusTech/dwm-titus#133](https://github.com/ChrisTitusTech/dwm-titus/pull/133) - Debian - LightDM config fix
 - [ChrisTitusTech/dwm-titus#127](https://github.com/ChrisTitusTech/dwm-titus/pull/127) - Fixed debian dconf-cli install
 - [ChrisTitusTech/linutil#1344](https://github.com/ChrisTitusTech/linutil/pull/1344) - 943 Local Setup - Kept Old US Local Setup In place
