@@ -41,8 +41,8 @@
 
 ### 🔨 Recent pull requests
 
-- [technicks89/Lyona#576](https://github.com/technicks89/Lyona/pull/576) - lyona-upgrade-all: remote hosts, services, firmware, AI tools and the rest (#568)
-- [technicks89/Lyona#575](https://github.com/technicks89/Lyona/pull/575) - lyona-upgrade-all: shells, plugins, dotfiles and CLI extensions (#567)
+- [technicks89/Lyona#584](https://github.com/technicks89/Lyona/pull/584) - Safer defaults: pin npx skills, sudo -k after lyona-upgrade-all, Skip xclip on by default (#581)
+- [technicks89/Lyona#578](https://github.com/technicks89/Lyona/pull/578) - Docs site on Astro in the dwm-titus style, and the 2026.12.0-beta.1 release setup
 - [ChrisTitusTech/dwm-titus#133](https://github.com/ChrisTitusTech/dwm-titus/pull/133) - Debian - LightDM config fix
 - [ChrisTitusTech/dwm-titus#127](https://github.com/ChrisTitusTech/dwm-titus/pull/127) - Fixed debian dconf-cli install
 - [ChrisTitusTech/linutil#1344](https://github.com/ChrisTitusTech/linutil/pull/1344) - 943 Local Setup - Kept Old US Local Setup In place
