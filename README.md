@@ -41,8 +41,8 @@
 
 ### 🔨 Recent pull requests
 
-- [technicks89/Lyona#593](https://github.com/technicks89/Lyona/pull/593) - Release 2026.12.0-beta.2 (hot-fix)
-- [technicks89/Lyona#592](https://github.com/technicks89/Lyona/pull/592) - lyona-update: install lyona-upgrade-all's headers when missing
+- [technicks89/Lyona#603](https://github.com/technicks89/Lyona/pull/603) - XLibre as an opt-in X server, with a way back to Xorg (#599)
+- [technicks89/Lyona#602](https://github.com/technicks89/Lyona/pull/602) - LibreWolf browser on x86_64 and "Lyona Linux" boot entries (#595, #600)
 - [ChrisTitusTech/dwm-titus#133](https://github.com/ChrisTitusTech/dwm-titus/pull/133) - Debian - LightDM config fix
 - [ChrisTitusTech/dwm-titus#127](https://github.com/ChrisTitusTech/dwm-titus/pull/127) - Fixed debian dconf-cli install
 - [ChrisTitusTech/linutil#1344](https://github.com/ChrisTitusTech/linutil/pull/1344) - 943 Local Setup - Kept Old US Local Setup In place
@@ -50,11 +50,11 @@
 
 ### ⭐ Recent stars
 
+- [ecklf/lg-luma](https://github.com/ecklf/lg-luma) - A native launcher for rooted LG webOS TVs
 - [Niko1221/Strata](https://github.com/Niko1221/Strata) - Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
 - [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) - The agent that grows with you
 - [ChrisTitusTech/lg-debloat](https://github.com/ChrisTitusTech/lg-debloat) - Debloat LG WebOS 2+ TVs
 - [technicks89/dwm-titus](https://github.com/technicks89/dwm-titus) - My Linux Desktop - Fedora/X11 Desktop Environment
-- [ChrisTitusTech/titstack](https://github.com/ChrisTitusTech/titstack) - Codex and AI skills
 
 ### 📫 How to reach me
 
