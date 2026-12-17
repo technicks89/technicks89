@@ -41,8 +41,8 @@
 
 ### 🔨 Recent pull requests
 
+- [technicks89/Lyona#612](https://github.com/technicks89/Lyona/pull/612) - Fix update-complete popup reappearing at every login (#611)
 - [technicks89/Lyona#610](https://github.com/technicks89/Lyona/pull/610) - lyona-update: defer the runtime check and skip pkexec over SSH (#609)
-- [technicks89/Lyona#607](https://github.com/technicks89/Lyona/pull/607) - Add Dependabot version updates for the docs site's npm dependencies
 - [ChrisTitusTech/dwm-titus#133](https://github.com/ChrisTitusTech/dwm-titus/pull/133) - Debian - LightDM config fix
 - [ChrisTitusTech/dwm-titus#127](https://github.com/ChrisTitusTech/dwm-titus/pull/127) - Fixed debian dconf-cli install
 - [ChrisTitusTech/linutil#1344](https://github.com/ChrisTitusTech/linutil/pull/1344) - 943 Local Setup - Kept Old US Local Setup In place
