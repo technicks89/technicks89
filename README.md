@@ -41,8 +41,8 @@
 
 ### 🔨 Recent pull requests
 
+- [technicks89/Lyona#618](https://github.com/technicks89/Lyona/pull/618) - Wait 30 seconds for a finger before the password prompt
 - [technicks89/Lyona#615](https://github.com/technicks89/Lyona/pull/615) - Changelog entries for the calendar and weather popup fixes
-- [technicks89/Lyona#614](https://github.com/technicks89/Lyona/pull/614) - Fix calendar popup cutoff and tidy weather popup
 - [ChrisTitusTech/dwm-titus#133](https://github.com/ChrisTitusTech/dwm-titus/pull/133) - Debian - LightDM config fix
 - [ChrisTitusTech/dwm-titus#127](https://github.com/ChrisTitusTech/dwm-titus/pull/127) - Fixed debian dconf-cli install
 - [ChrisTitusTech/linutil#1344](https://github.com/ChrisTitusTech/linutil/pull/1344) - 943 Local Setup - Kept Old US Local Setup In place
