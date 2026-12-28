@@ -50,11 +50,11 @@
 
 ### ⭐ Recent stars
 
+- [Rouzihiro/Gaming_on_Linux](https://github.com/Rouzihiro/Gaming_on_Linux) - A compatibility guide for running Windows games on ARM64 systems with 16k page size (Asahi Linux). Features Wine + FEX compatibility fixes, version recommendations, and installation instructions for Apple Silicon Macs.
 - [thunderbird/thunderbird-desktop](https://github.com/thunderbird/thunderbird-desktop) - The official repository for the Thunderbird desktop email client.
 - [ecklf/lg-luma](https://github.com/ecklf/lg-luma) - A native launcher for rooted LG webOS TVs
 - [Niko1221/Strata](https://github.com/Niko1221/Strata) - Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
 - [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) - The agent that grows with you
-- [ChrisTitusTech/lg-debloat](https://github.com/ChrisTitusTech/lg-debloat) - Debloat LG WebOS 2+ TVs
 
 ### 📫 How to reach me
 
