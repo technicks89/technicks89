@@ -29,14 +29,14 @@
 
 ### 👷 Currently working on
 
-- [Timberborn](https://github.com/technicks89/Timberborn)
 - [Lyona](https://github.com/technicks89/Lyona) - An Arch based version of DWM-Titus
+- [Timberborn](https://github.com/technicks89/Timberborn)
 - [mybash](https://github.com/technicks89/mybash)
 
 ### 🌱 Latest projects
 
-- [Timberborn](https://github.com/technicks89/Timberborn)
 - [Lyona](https://github.com/technicks89/Lyona) - An Arch based version of DWM-Titus
+- [Timberborn](https://github.com/technicks89/Timberborn)
 - [mybash](https://github.com/technicks89/mybash)
 
 ### 🔨 Recent pull requests
