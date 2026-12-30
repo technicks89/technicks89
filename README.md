@@ -41,8 +41,8 @@
 
 ### 🔨 Recent pull requests
 
-- [technicks89/Lyona#624](https://github.com/technicks89/Lyona/pull/624) - Say when printer discovery is off, and keep Avahi's host name current (#623)
-- [technicks89/Lyona#622](https://github.com/technicks89/Lyona/pull/622) - Find network printers: enable CUPS and Avahi, resolve .local names (#620)
+- [technicks89/Lyona#628](https://github.com/technicks89/Lyona/pull/628) - Fix update and rollback faults
+- [technicks89/Lyona#626](https://github.com/technicks89/Lyona/pull/626) - Fix dwm crashes, first boot and installer faults
 - [ChrisTitusTech/dwm-titus#133](https://github.com/ChrisTitusTech/dwm-titus/pull/133) - Debian - LightDM config fix
 - [ChrisTitusTech/dwm-titus#127](https://github.com/ChrisTitusTech/dwm-titus/pull/127) - Fixed debian dconf-cli install
 - [ChrisTitusTech/linutil#1344](https://github.com/ChrisTitusTech/linutil/pull/1344) - 943 Local Setup - Kept Old US Local Setup In place
