@@ -41,8 +41,8 @@
 
 ### 🔨 Recent pull requests
 
-- [technicks89/Lyona#634](https://github.com/technicks89/Lyona/pull/634) - Fix Wi-Fi, Bluetooth and keyboard faults in the interface
-- [technicks89/Lyona#633](https://github.com/technicks89/Lyona/pull/633) - Fix interrupted updates and incomplete rollbacks
+- [technicks89/Lyona#639](https://github.com/technicks89/Lyona/pull/639) - Fix the indentation in the ISO builder test
+- [technicks89/Lyona#638](https://github.com/technicks89/Lyona/pull/638) - Build the ISO without mksquashfs's duplicate check
 - [ChrisTitusTech/dwm-titus#133](https://github.com/ChrisTitusTech/dwm-titus/pull/133) - Debian - LightDM config fix
 - [ChrisTitusTech/dwm-titus#127](https://github.com/ChrisTitusTech/dwm-titus/pull/127) - Fixed debian dconf-cli install
 - [ChrisTitusTech/linutil#1344](https://github.com/ChrisTitusTech/linutil/pull/1344) - 943 Local Setup - Kept Old US Local Setup In place
