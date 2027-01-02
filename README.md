@@ -29,20 +29,21 @@
 
 ### 👷 Currently working on
 
+- [Lyona-W](https://github.com/technicks89/Lyona-W) - Lyona's desktop on Wayland, with the Mango compositor. For Arch Linux. In development.
 - [Lyona](https://github.com/technicks89/Lyona) - An Arch based version of DWM-Titus
 - [Timberborn](https://github.com/technicks89/Timberborn)
-- [mybash](https://github.com/technicks89/mybash)
 
 ### 🌱 Latest projects
 
+- [Lyona-W](https://github.com/technicks89/Lyona-W) - Lyona's desktop on Wayland, with the Mango compositor. For Arch Linux. In development.
 - [Lyona](https://github.com/technicks89/Lyona) - An Arch based version of DWM-Titus
 - [Timberborn](https://github.com/technicks89/Timberborn)
 - [mybash](https://github.com/technicks89/mybash)
 
 ### 🔨 Recent pull requests
 
-- [technicks89/Lyona#645](https://github.com/technicks89/Lyona/pull/645) - Release 2027.01.0
-- [technicks89/Lyona#644](https://github.com/technicks89/Lyona/pull/644) - Let other windows come in front of Settings and System Health
+- [technicks89/Lyona#647](https://github.com/technicks89/Lyona/pull/647) - Scan with a CodeQL workflow that handles QML's JavaScript
+- [technicks89/Lyona#646](https://github.com/technicks89/Lyona/pull/646) - Move the documentation site to lyona.technicks89.com
 - [ChrisTitusTech/dwm-titus#133](https://github.com/ChrisTitusTech/dwm-titus/pull/133) - Debian - LightDM config fix
 - [ChrisTitusTech/dwm-titus#127](https://github.com/ChrisTitusTech/dwm-titus/pull/127) - Fixed debian dconf-cli install
 - [ChrisTitusTech/linutil#1344](https://github.com/ChrisTitusTech/linutil/pull/1344) - 943 Local Setup - Kept Old US Local Setup In place
